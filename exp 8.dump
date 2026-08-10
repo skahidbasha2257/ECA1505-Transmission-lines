@@ -1,0 +1,26 @@
+
+
+		DUMP OF GEOMETRY
+
+cntr_seg=10, pln_seg=10, coupling=0.0254, risetime=1e-009
+conductivity=5.8e+007, frequency=1e+008, half min dim=0.7
+1 ground planes, top thickness=1, bottom thickness=1
+
+SIGNAL CONDUCTORS:
+
+R RectCond2R1 rectangle
+	low left = (50,10), up right = (68,11.4)
+
+R RectCond1R0 rectangle
+	low left = (1,10), up right = (19,11.4)
+
+
+GROUND CONDUCTORS:
+
+
+DIELECTRICS:
+
+	low left = (-68,0), up right = (136,10)
+	constant=3.02, tangent=0
+
+
