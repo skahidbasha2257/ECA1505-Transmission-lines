@@ -1,0 +1,84 @@
+
+2026 08 10 10:54:32 mahes NMMTL_2DLF
+
+File = C:/Users/mahes/OneDrive/Documents/TLWG/exp 9
+Number of Signal Lines  =   2
+Number of Ground Planes =   1
+Number of Ground Wires  =   0
+Coupling Length =   0.02540 meters
+Rise Time =  1000.0000 picoseconds
+Contour (conductor) segments [cseg] = 10
+Ground Plane/Dielectric segments [dseg] = 10
+Conductivity RectCond2R1 = 1 siemens/meter
+Conductivity RectCond1R0 = 1 siemens/meter
+Note: minimum frequency for surface current assumptions is 26 MHz.
+Mutual and Self Electrostatic Induction:
+B(Active Signal , Passive Signal) Farads/Meter
+B( ::RectCond2R1 , ::RectCond2R1 )=  8.0278111e-011
+B( ::RectCond2R1 , ::RectCond1R0 )= -3.1728675e-011
+B( ::RectCond1R0 , ::RectCond2R1 )= -3.1216571e-011
+B( ::RectCond1R0 , ::RectCond1R0 )=  8.0509259e-011
+
+Mutual and Self Inductance:
+L(Active Signal , Passive Signal) Henrys/Meter
+L( ::RectCond2R1 , ::RectCond2R1 )=  3.4840537e-007
+L( ::RectCond2R1 , ::RectCond1R0 )=  1.7809685e-007
+L( ::RectCond1R0 , ::RectCond2R1 )=  1.7819683e-007
+L( ::RectCond1R0 , ::RectCond1R0 )=  3.4837919e-007
+
+Asymmetry Ratios:
+
+  Asymmetry ratio for inductance matrix:
+     0.056134% (max), 0.056134% (average)
+
+**********
+  Asymmetry ratio for electrostatic induction matrix:
+     1.614011% (max), 1.614011% (average).
+  (Note values greater than 1% are a probable indication of too few elements.
+  Try adjusting CSEG and DSEG attributes.)
+**********
+
+Characteristic Impedance (Ohms):
+For Signal Line ::RectCond2R1= 65.8785
+For Signal Line ::RectCond1R0= 65.7814
+
+Characteristic Impedance Odd/Even (Ohms):
+  odd= 38.9938
+ even= 104.138
+
+Effective Dielectric Constant:
+For Signal Line ::RectCond2R1= 1.85906
+For Signal Line ::RectCond1R0= 1.86427
+
+Propagation Velocity (meters/second):
+For Signal Line ::RectCond2R1=  2.1987403e+008
+For Signal Line ::RectCond1R0=  2.1956643e+008
+
+Propagation Velocity Odd/Even (meters/second):
+  odd= 2.2896e+008
+ even= 1.97792e+008
+
+Propagation Delay (seconds/meter):
+For Signal Line ::RectCond2R1=  4.5480587e-009
+For Signal Line ::RectCond1R0=  4.5544303e-009
+
+Propagation Delay Odd/Even (seconds/meter):
+  odd= 4.36757e-009
+ even= 5.05583e-009
+
+Rdc:
+Rdc(Active Signal , Passive Signal) Ohms/Meter
+Rdc( ::RectCond2R1 , ::RectCond2R1 )=  2.0000000e-001
+Rdc( ::RectCond2R1 , ::RectCond1R0 )=  0.0000000e+000
+Rdc( ::RectCond1R0 , ::RectCond2R1 )=  0.0000000e+000
+Rdc( ::RectCond1R0 , ::RectCond1R0 )=  2.0000000e-001
+
+Far-End (Forward) Cross Talk:
+FXT(Active Signal, Passive Signal)
+FXT( ::RectCond2R1 , ::RectCond1R0 )= -8.27965e-003 =   -41.63976 dB
+
+Near-End (Backward) Cross Talk:
+BXT(Active Signal, Passive Signal)
+BXT( ::RectCond2R1 , ::RectCond1R0 )= 5.19716e-002 =   -25.68468 dB
+
+NOTE: Cross talk results assume there are no reflections.
